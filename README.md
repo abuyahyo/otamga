@@ -1,69 +1,41 @@
-
 <div align="center">
 
 <img src="icons/icon-192.png" width="96" height="96" alt="Отамга">
 
-# Отамга — Ота учун мактуб
+# Отамга — Отам учун мактуб
 
-**Отага бўлган эҳтиром ва дуо — махсус тузилган саҳифа**
+**Отага бўлган меҳр, эҳтиром ва миннатдорликни ифода этувчи махсус веб-саҳифа**
 
 [**📖 Очиш → abuyahyo.github.io/otamga**](https://abuyahyo.github.io/otamga/)
 
 </div>
 
----
+## Лойиҳа ҳақида
 
-## ✨ Имкониятлар
+Бу саҳифа отага аталган самимий сўзлар, дуо ва миннатдорлик мактубини чиройли ва содда кўринишда тақдим этиш учун яратилган.
 
-### 👨 Ота учун
-- Отага махсус мактуб-саҳифа: миннатдорлик ایфодалари
-- Хадис ва манбалардан тезгалар: "Бобо изтироф ва сабр илазинг"
-- Дуо ўқиш: Исломда отага дуо қилиш
-
----
-
-## 🚀 Ишга тушириш
+## Ишга тушириш
 
 ```bash
 git clone https://github.com/abuyahyo/otamga.git
 cd otamga
-# index.html браузерда очиш етади
+# index.html файлини браузерда очинг
 ```
 
----
+## Манбалар
 
-## 🗂 Лойиҳа тузилиши
+Агар саҳифада Қуръон оятлари ёки ҳадислардан иқтибослар ишлатилган бўлса, уларнинг сура/оят рақами ва ҳадис манбалари матн остида кўрсатиб борилади.
 
-| Файл | Вазифаси |
-|------|----------|
-| `index.html` | Бутун илова |
-| `icons/` | Иконкалар |
+## English
 
----
+# Otamga — A Letter to My Father
 
-## 🤝 Ҳисса қўшиш
+A dedicated web page expressing love, respect, and gratitude toward a father.
 
-Хатолик топсангиз — [Issue](https://github.com/abuyahyo/otamga/issues) очанг.
+### Local Usage
 
----
-
-## 🇬🇧 English
-
-<div align="center">
-
-# Otamga — A Page for Father
-
-A personal page of gratitude: Islamic guidance on honoring one's father, relevant hadiths and supplications.
-
-</div>
-
-### Features
-- Collection of hadiths about kindness and respect toward parents
-- Duas for one's father
-
-### Usage
 ```bash
 git clone https://github.com/abuyahyo/otamga.git
 cd otamga
-# open index.html in a browser
+# Open index.html in a browser
 ```
